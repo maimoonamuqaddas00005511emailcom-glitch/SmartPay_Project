@@ -1,0 +1,56 @@
+<!DOCTYPE html> <!-- Tell browser this is an HTML5 page -->
+<html lang="en"> <!-- Start HTML and set language -->
+<head> <!-- Page information starts -->
+  <meta charset="UTF-8"> <!-- Support normal text characters -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Make page responsive -->
+  <title>SmartPay | Wallet Dashboard</title> <!-- Set browser tab title -->
+  <link rel="stylesheet" href="css/style.css"> <!-- Connect common CSS file -->
+</head> <!-- Page information ends -->
+<body> <!-- Visible page content starts -->
+  <header class="navbar"> <!-- Create top navigation bar -->
+    <a class="logo" href="index.html">SmartPay</a> <!-- Show project logo/name -->
+    <nav> <!-- Navigation links -->
+      <a href="index.html">Home</a> <!-- Link to home page -->
+      <a href="about.html">About</a> <!-- Link to about page -->
+      <a href="dashboard.html">Wallet Dashboard</a> <!-- Link to dynamic page -->
+    </nav> <!-- Navigation links end -->
+  </header> <!-- Navigation bar ends -->
+  <main class="content-page"> <!-- Main dashboard section -->
+    <section class="panel"> <!-- Dashboard form card -->
+      <p class="eyebrow">DYNAMIC PAGE</p> <!-- Small heading -->
+      <h1>Wallet Dashboard</h1> <!-- Main heading -->
+      <p class="muted">Update your demo balance, package fee, expiry and AutoPay setting.</p> <!-- Explain controls -->
+      <div class="balance-box"> <!-- Wallet balance display -->
+        <span>Demo Wallet Balance</span> <!-- Balance label -->
+        <strong id="balance">PKR 0.00</strong> <!-- Balance amount loaded from API -->
+      </div> <!-- Wallet balance display ends -->
+      <form id="walletForm"> <!-- Form to add demo funds -->
+        <label for="addAmount">Add demo funds (PKR)</label> <!-- Input label -->
+        <input id="addAmount" type="number" min="1" step="0.01" placeholder="Example: 500" required> <!-- Amount input -->
+        <button class="button" type="submit">Add Demo Funds</button> <!-- Add funds button -->
+      </form> <!-- Form ends -->
+      <hr> <!-- Divider line -->
+      <form id="packageForm"> <!-- Form to set package info -->
+        <label for="packageFee">Wi-Fi package fee (PKR)</label> <!-- Fee input label -->
+        <input id="packageFee" type="number" min="1" step="0.01" placeholder="Example: 1000" required> <!-- Fee input -->
+        <label for="expiryDate">Package expiry date and time</label> <!-- Expiry input label -->
+        <input id="expiryDate" type="datetime-local" required> <!-- Date/time input -->
+        <label class="toggle-row" for="autoPay"> <!-- AutoPay switch label -->
+          <span>AutoPay</span> <!-- AutoPay text -->
+          <input id="autoPay" type="checkbox"> <!-- AutoPay checkbox -->
+        </label> <!-- AutoPay switch label ends -->
+        <button class="button" type="submit">Save Package Settings</button> <!-- Save settings button -->
+      </form> <!-- Package form ends -->
+      <p id="message" class="message" aria-live="polite"></p> <!-- Show API messages -->
+      <section class="status-card"> <!-- Package status section -->
+        <h2>Package Status</h2> <!-- Status heading -->
+        <p id="packageStatus">Loading...</p> <!-- Status text loaded from API -->
+      </section> <!-- Package status section ends -->
+      <button id="refreshButton" class="button secondary" type="button">Refresh Wallet</button> <!-- Refresh button -->
+      <p class="notice">Demo only: AutoPay deduction is simulated by the backend when you press Refresh after expiry. No real payment is made.</p> <!-- Safety notice -->
+    </section> <!-- Dashboard form card ends -->
+  </main> <!-- Main dashboard section ends -->
+  <footer>SmartPay • Student Full-Stack Project</footer> <!-- Footer text -->
+  <script src="js/dashboard.js"></script> <!-- Connect dashboard JavaScript -->
+</body> <!-- Visible page content ends -->
+</html> <!-- HTML page ends -->

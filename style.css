@@ -1,0 +1,68 @@
+/* Set the main colors and default font for every page */
+:root { --navy: #172554; --blue: #3b82f6; --pale: #eff6ff; --ink: #1e293b; --muted: #64748b; }
+/* Remove default spacing and make sizing easier */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+/* Set the page font, background and text color */
+body { font-family: Arial, sans-serif; background: #f1f5f9; color: var(--ink); line-height: 1.6; min-height: 100vh; }
+/* Style the navigation bar */
+.navbar { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 18px 8%; background: white; box-shadow: 0 3px 12px #0f172a12; }
+/* Style the project logo */
+.logo { font-size: 1.5rem; font-weight: bold; color: var(--navy); text-decoration: none; }
+/* Arrange navigation links */
+nav { display: flex; flex-wrap: wrap; gap: 20px; }
+/* Style navigation links */
+nav a { color: var(--ink); text-decoration: none; font-weight: 600; }
+/* Add blue color when hovering on navigation links */
+nav a:hover { color: var(--blue); }
+/* Center the home page content */
+.hero { min-height: 78vh; display: grid; place-items: center; padding: 40px 8%; }
+/* Style the large home page card */
+.hero-card { max-width: 760px; padding: 55px; background: white; border-radius: 22px; box-shadow: 0 15px 40px #0f172a12; }
+/* Set main heading sizes */
+h1 { color: var(--navy); font-size: clamp(2rem, 5vw, 3rem); line-height: 1.2; margin: 12px 0 18px; }
+/* Style small uppercase headings */
+.eyebrow { color: var(--blue); font-size: .8rem; letter-spacing: 2px; font-weight: bold; }
+/* Style paragraphs in hero card */
+.hero-card p { margin-bottom: 22px; }
+/* Center the content pages */
+.content-page { max-width: 850px; margin: 45px auto; padding: 0 20px; }
+/* Style the common content panel */
+.panel { background: white; padding: 35px; border-radius: 18px; box-shadow: 0 10px 30px #0f172a10; }
+/* Style the panel paragraphs */
+.panel p { margin: 12px 0; }
+/* Style subheadings */
+h2 { color: var(--navy); font-size: 1.25rem; margin: 20px 0 10px; }
+/* Add space to ordered lists */
+ol { padding-left: 25px; margin: 10px 0 20px; }
+/* Style all buttons */
+.button { display: inline-block; border: 0; border-radius: 9px; padding: 12px 18px; background: var(--blue); color: white; font-weight: bold; text-decoration: none; cursor: pointer; margin-top: 10px; }
+/* Darken button on hover */
+.button:hover { background: #2563eb; }
+/* Style secondary buttons */
+.secondary { background: var(--navy); }
+/* Style the wallet balance box */
+.balance-box { display: flex; flex-direction: column; padding: 20px; background: var(--pale); border-radius: 12px; margin: 20px 0; }
+/* Make the balance amount large */
+.balance-box strong { font-size: 2rem; color: var(--navy); }
+/* Style form labels */
+label { display: block; font-weight: bold; margin: 14px 0 6px; }
+/* Style form inputs */
+input[type="number"], input[type="datetime-local"] { width: 100%; padding: 12px; border: 1px solid #cbd5e1; border-radius: 8px; font: inherit; background: white; }
+/* Arrange AutoPay label and checkbox */
+.toggle-row { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; }
+/* Set checkbox size */
+.toggle-row input { width: 22px; height: 22px; accent-color: var(--blue); }
+/* Style divider */
+hr { border: 0; border-top: 1px solid #e2e8f0; margin: 25px 0; }
+/* Style package status card */
+.status-card { background: #f8fafc; padding: 15px 20px; border-radius: 10px; margin: 20px 0; }
+/* Style the status message */
+.message { font-weight: bold; color: #047857; }
+/* Style the caution notice */
+.notice { color: #92400e; background: #fffbeb; padding: 12px; border-radius: 8px; font-size: .9rem; margin-top: 18px; }
+/* Style supporting text */
+.muted { color: var(--muted); }
+/* Style the page footer */
+footer { text-align: center; color: var(--muted); padding: 25px; }
+/* Make pages look good on small screens */
+@media (max-width: 600px) { .navbar { flex-direction: column; } .hero-card, .panel { padding: 25px; } }
